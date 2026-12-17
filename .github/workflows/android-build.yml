@@ -1,4 +1,6 @@
+
 name: Build Refiq El Kanisa APK
+
 on:
   workflow_dispatch:
   push:
@@ -7,6 +9,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -14,7 +17,15 @@ jobs:
       - name: Extract Flutter project
         run: |
           mkdir source
-          unzip -q refiq-elkanisa-source.zip -d source
+          unzip -q refiq-elkanisa.zip -d source
+          test -f source/pubspec.yaml
+          test -d source/lib
+          
+      - name: Add Firebase configuration
+        run: |
+          test -f android/app/google-services.json
+          mkdir -p source/android/app
+          cp android/app/google-services.json source/android/app/google-services.json
 
       - name: Set up Java
         uses: actions/setup-java@v4
