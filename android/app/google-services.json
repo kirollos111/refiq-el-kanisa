@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219833211308",
+    "project_id": "rafiq-el-kenisa",
+    "storage_bucket": "rafiq-el-kenisa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219833211308:android:54da4b76f9833c37dec209",
+        "android_client_info": {
+          "package_name": "com.refiq.elkanisa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApijWgvChG_ejIWEov5oyhLfbv0NNqB3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
